@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Calendar-aware NetCDF collection time preflight."
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 authors = [{name = "KanadeK"}]
 dependencies = ['netCDF4>=1.6.5,<2', 'cftime>=1.6.3,<2', 'numpy>=1.24,<3']
 
